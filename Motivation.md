@@ -1,6 +1,6 @@
 # Elevator pitch
 
-We want to provide a service that categorize expenses. This service offers a restful API for fintechs and banking apps. The core of this service would be Pytorch to predict the expense type.
+We want to provide a service that categorize expenses. This service offers a restful API for fintechs and financial service provides. The core of this service would be Pytorch to predict the expense type.
 
 Additionally, we built a basic app to demonstrate the experience as a final user.
 
